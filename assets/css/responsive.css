@@ -1,0 +1,520 @@
+@media (min-width: 1700px) {
+  .hero-copy {
+    padding-left: 1.3rem;
+  }
+}
+@media (max-width: 1000px) {
+  :root {
+    --gutter: clamp(1.4rem, 4vw, 3rem);
+    --header: 4.5rem;
+  }
+  .nav-row {
+    gap: 1.4rem;
+  }
+  .nav-row nav {
+    gap: 1.4rem;
+  }
+  .hero-copy h1 {
+    font-size: clamp(3.465rem, 6.75vw, 4.77rem);
+  }
+  .hero-shell {
+    min-height: 580px;
+    grid-template-columns: 1.08fr 0.92fr;
+  }
+  .hero-copy .btn {
+    padding-inline: 1rem;
+    font-size: 0.765rem;
+  }
+  .hero-object .figure-field {
+    aspect-ratio: 0.93;
+  }
+  .bento {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .solution-tile {
+    grid-column: auto;
+    min-height: 235px;
+  }
+  .footer-grid {
+    grid-template-columns: 1.25fr 0.75fr 1fr 1fr;
+    gap: 1rem;
+  }
+  .reasons-list,
+  .benefit-list {
+    gap: 1.5rem;
+  }
+  .split {
+    gap: 2.5rem;
+  }
+  .approach ol {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 2rem;
+  }
+  .enquiry-layout {
+    gap: 5%;
+  }
+  .node {
+    font-size: 0.74rem;
+    gap: 0.25rem;
+    padding: 0.35rem 0.45rem;
+  }
+  .node .icon {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --gutter: 1.25rem;
+    --header: 4.15rem;
+    --pad: 3.8rem;
+  }
+  .nav-row {
+    height: var(--header) !important;
+    gap: 0.6rem;
+  }
+  .brand img {
+    width: 144px;
+  }
+  .nav-actions {
+    gap: 0.25rem;
+  }
+  .btn.nav-cta {
+    font-size: 0.79rem;
+    min-height: 39px;
+    padding: 0.5rem 0.7rem;
+    gap: 0.55rem;
+  }
+  .menu-toggle {
+    display: grid;
+  }
+  .nav-row nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    display: flex;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.4rem var(--gutter) 1.15rem;
+    background: #11130f;
+    border-bottom: 1px solid var(--line);
+  }
+  html.js .nav-row nav:not(.open) {
+    display: none;
+  }
+  .nav-row nav.open {
+    animation: menu-in 0.25s ease-out;
+  }
+  .nav-row nav a {
+    font-size: 0.972rem;
+    padding: 0.7rem 0;
+  }
+  .nav-row nav a::after {
+    right: auto;
+    width: 1.8rem;
+    bottom: 0.3rem;
+  }
+  html:not(.js) .nav-row {
+    height: auto !important;
+    flex-wrap: wrap;
+    padding-block: 0.6rem;
+  }
+  html:not(.js) .nav-row nav {
+    position: static;
+    order: 3;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.3rem;
+    padding: 0.3rem 0;
+    background: none;
+    border: 0;
+  }
+  html:not(.js) .nav-row nav a {
+    font-size: 0.765rem;
+  }
+  html:not(.js) .menu-toggle {
+    display: none;
+  }
+  @keyframes menu-in {
+    from {
+      clip-path: inset(0 0 100% 0);
+    }
+  }
+  .hero-shell {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 0.7rem;
+    padding-block: 2.6rem 4.25rem;
+  }
+  .hero-copy h1 {
+    font-size: clamp(3.195rem, 9.27vw, 4.905rem);
+    line-height: 0.94;
+  }
+  .hero-copy .eyebrow {
+    margin-bottom: 1.05rem;
+    font-size: 0.7rem;
+  }
+  .hero-description {
+    font-size: 0.882rem;
+    line-height: 1.52;
+    margin: 1.15rem 0 1.25rem;
+    max-width: 43ch;
+  }
+  .hero-copy .btn {
+    min-height: 44px;
+    padding: 0.7rem 0.85rem;
+  }
+  .hero-copy .actions {
+    gap: 0.55rem;
+  }
+  .hero-object {
+    width: 100%;
+    height: clamp(240px, 57vw, 380px);
+    margin-top: 0.45rem;
+  }
+  .hero-object .figure-field {
+    height: 100%;
+    width: min(100%, 505px);
+    aspect-ratio: auto;
+  }
+  .figure-label {
+    bottom: -1.65rem;
+    font-size: 0.62rem;
+  }
+  .hero-grid {
+    inset: 30% 0 0;
+  }
+  .hero-foot {
+    bottom: 0.45rem;
+  }
+  .frame-count {
+    font-size: 0.65rem;
+  }
+  .gallery-nav button {
+    width: 38px;
+    height: 38px;
+  }
+  .scroll-cue {
+    font-size: 0.64rem;
+  }
+  .marquee {
+    padding: 0.8rem 0;
+  }
+  .marquee b {
+    margin: 0 1.2rem;
+  }
+  .split,
+  .intro-layout,
+  .about-layout,
+  .mission-layout,
+  .enquiry-layout,
+  .record-content,
+  .industry-layout {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .section-heading {
+    align-items: flex-start;
+    gap: 0.8rem;
+    flex-direction: column;
+  }
+  .hero-copy .eyebrow i {
+    width: 5px;
+    height: 5px;
+  }
+  .figure-corners {
+    opacity: 0.65;
+  }
+  .eyebrow {
+    margin-bottom: 1.2rem;
+  }
+  .bento {
+    gap: 0.7rem;
+  }
+  .solution-tile {
+    min-height: 215px;
+  }
+  .tile-caption {
+    left: 0.7rem;
+    right: 0.5rem;
+    bottom: 0.8rem;
+    gap: 0.4rem;
+  }
+  .tile-caption > .icon {
+    width: 16px;
+  }
+  .tile-caption h3 {
+    font-size: 1.008rem;
+  }
+  .tile-caption p {
+    display: none;
+  }
+  .network-map {
+    height: 300px;
+  }
+  .node {
+    font-size: 0.72rem;
+  }
+  .journey-sticky {
+    position: static;
+  }
+  .journey-image {
+    aspect-ratio: 2.2;
+  }
+  .stage {
+    padding: 1.3rem 0 1.3rem 1.1rem;
+    gap: 0.8rem;
+  }
+  .stage::before {
+    top: 1.7rem;
+  }
+  .journey .stage-index {
+    font-size: 0.7rem;
+  }
+  .industry-image {
+    aspect-ratio: 2;
+  }
+  .reasons-list,
+  .benefit-list {
+    grid-template-columns: 1fr 1fr;
+  }
+  .closing .shell > div {
+    max-width: 85%;
+  }
+  .closing-art {
+    left: 15%;
+    opacity: 0.48;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.7rem 1rem;
+  }
+  .footer-base {
+    align-items: flex-start;
+    gap: 0.5rem;
+    flex-direction: column;
+  }
+  .footer-base > div {
+    gap: 1.4rem;
+  }
+  .about-layout h1 {
+    font-size: clamp(2.88rem, 8.19vw, 4.77rem);
+    max-width: 14ch;
+  }
+  .about-layout figure img {
+    aspect-ratio: 1.65;
+  }
+  .mission-layout figure img {
+    aspect-ratio: 1.55;
+  }
+  .approach ol {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .approach li {
+    border: 0;
+    border-left: 1px solid #adb8a1;
+    padding: 0.1rem 0 1.5rem 1.2rem;
+  }
+  .approach li::before {
+    top: 0.5rem;
+    left: -4px;
+  }
+  .catalogue-hero > .shell,
+  .contact-hero > .shell {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-block: 2.7rem 1.5rem;
+    gap: 1.25rem;
+  }
+  .catalogue-intro,
+  .contact-hero > .shell > div {
+    width: 100%;
+  }
+  .catalogue-intro h1,
+  .contact-hero h1 {
+    font-size: clamp(2.835rem, 8.1vw, 4.5rem);
+  }
+  .module-sculpture,
+  .contact-hero figure {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(215px, 52vw, 330px);
+  }
+  .contact-hero figure img {
+    mask-image: none;
+  }
+  .service-record summary {
+    grid-template-columns: 1.65rem 2.35rem minmax(0, 1fr) 2.15rem;
+    gap: 0.55rem;
+    padding: 1rem .8rem;
+    min-height: 5rem;
+  }
+  .service-record summary > .icon:first-of-type {
+    width: 1.15rem;
+    height: 1.15rem;
+    padding: .45rem;
+  }
+  .service-record summary > .icon:last-child {
+    padding: .45rem;
+  }
+  .record-no {
+    font-size: 0.7rem;
+  }
+  .record-content {
+    gap: 1rem;
+    padding: .25rem .8rem 1rem;
+  }
+  .record-art {
+    aspect-ratio: 1.75;
+  }
+  .enquiry-layout aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+  }
+  .enquiry-layout aside > .eyebrow {
+    grid-column: 1/-1;
+    margin-bottom: 0;
+  }
+  .contact-address {
+    margin: 0;
+  }
+  .contact-address address {
+    font-size: 0.81rem;
+  }
+  .enquiry-layout {
+    gap: 2rem;
+  }
+  .about-hero {
+    padding-block: 3rem;
+  }
+  .jump-label {
+    width: 100%;
+  }
+  .jump-label select {
+    width: 100%;
+  }
+}
+@media (max-width: 390px) {
+  :root {
+    --gutter: 1rem;
+  }
+  .brand img {
+    width: 125px;
+  }
+  .btn.nav-cta {
+    gap: 0.35rem;
+    padding: 0.5rem;
+  }
+  .hero-copy .btn {
+    font-size: 0.79rem;
+    padding-inline: 0.7rem;
+  }
+  .hero-shell {
+    padding-top: 2rem;
+  }
+  .hero-copy h1 {
+    font-size: clamp(2.97rem, 12.06vw, 3.42rem);
+  }
+  .hero-object {
+    height: 215px;
+  }
+  .hero-object .figure-label {
+    left: 0.25rem;
+    bottom: 0.1rem;
+    transform: none;
+    background: #080908;
+    padding: 0.15rem;
+  }
+  .hero-description {
+    font-size: 0.846rem;
+  }
+  .gallery-nav {
+    gap: 0.23rem;
+  }
+  .footer-grid {
+    gap: 1.5rem 0.7rem;
+  }
+  .reasons-list,
+  .benefit-list {
+    grid-template-columns: 1fr;
+  }
+  .bento {
+    grid-template-columns: 1fr;
+  }
+  .solution-tile {
+    min-height: 190px;
+  }
+  .node {
+    font-size: 0.72rem;
+  }
+  .enquiry-layout aside {
+    grid-template-columns: 1fr;
+  }
+  .network-map {
+    height: 265px;
+  }
+  .record-content .btn {
+    font-size: 0.765rem;
+  }
+}
+@media (pointer: coarse) {
+  .btn,
+  .nav-row nav a,
+  .gallery-nav button,
+  .nav-cta {
+    min-height: 44px;
+  }
+  .gallery-nav button {
+    min-width: 44px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-object {
+    height: clamp(262px, 67vw, 410px);
+    padding-top: 1rem;
+  }
+  .hero-object #core-viewport .core-controls {
+    top: -12px;
+    right: 4px;
+  }
+  .hero-object .core-image {
+    inset: 7% 5% 0;
+    height: 93%;
+  }
+  .figure-label,
+  .hero-object .figure-label {
+    bottom: 0;
+    left: 0;
+    transform: none;
+    background: transparent;
+    padding: 0;
+  }
+  .gallery-nav .hero-pause {
+    margin-right: 0.25rem;
+  }
+  .hero-foot .scroll-cue {
+    gap: 0.45rem;
+  }
+  .module-sculpture img {
+    mask-image: linear-gradient(0deg, transparent, #000 9% 88%, transparent);
+  }
+}
+@media (max-width: 350px) {
+  .gallery-nav {
+    gap: 0.14rem;
+  }
+  .gallery-nav .hero-pause {
+    margin-right: 0;
+  }
+  .frame-count {
+    margin-right: 0.1rem;
+  }
+  .hero-foot .scroll-cue {
+    font-size: 0.6rem;
+  }
+}

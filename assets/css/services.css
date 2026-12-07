@@ -1,0 +1,386 @@
+.catalogue-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #12120f;
+}
+.catalogue-hero > .shell {
+  position: relative;
+  min-height: clamp(420px, 64vh, 760px);
+  display: flex;
+  align-items: center;
+  padding-block: 4.5rem;
+}
+.catalogue-intro {
+  width: 62%;
+  position: relative;
+  z-index: 2;
+}
+.catalogue-intro p:not(.eyebrow) {
+  margin: 1.5rem 0 1.8rem;
+  color: #c1c2b8;
+  max-width: 43ch;
+}
+.catalogue-intro h1 {
+  font-size: clamp(3.06rem, 5.31vw, 6.84rem);
+}
+.catalogue-intro em {
+  color: var(--copper);
+}
+.module-sculpture {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 46%;
+  isolation: isolate;
+}
+.module-sculpture img {
+  mix-blend-mode: lighten;
+  object-fit: contain;
+}
+.module-orbit {
+  position: absolute;
+  left: 10%;
+  top: 20%;
+  width: 76%;
+  height: 58%;
+  border: 1px solid #ab8d4c70;
+  border-radius: 50%;
+  transform: rotate(-35deg);
+  animation: orbit 14s ease-in-out infinite alternate;
+}
+.module-orbit.second {
+  transform: rotate(68deg);
+  animation-direction: alternate-reverse;
+  animation-duration: 20s;
+}
+.catalogue {
+  background: #171815;
+}
+.catalogue .section-heading {
+  align-items: flex-end;
+}
+.catalogue .section-heading p {
+  max-width: 50ch;
+}
+.jump-label {
+  color: var(--muted);
+  font-size: 0.765rem;
+  font-weight: 600;
+}
+.jump-label select {
+  display: block;
+  color: var(--white);
+  margin-top: 0.4rem;
+  max-width: 100%;
+  font-size: 0.855rem;
+  background-color: #20211c;
+  border: 1px solid #606554;
+  padding: 0.7rem 2.4rem 0.7rem 0.8rem;
+  border-radius: 3px;
+}
+.service-record {
+  border-top: 1px solid #45473d;
+  scroll-margin-top: 12px;
+}
+.service-records {
+  border-bottom: 1px solid #45473d;
+}
+.service-record summary {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.45rem 0.3rem;
+  min-height: 65px;
+  font: 500 clamp(0.9rem, 1.65vw, 1.75rem) / 1.25 var(--display);
+  letter-spacing: -0.04em;
+}
+.service-record summary .icon {
+  width: 1.25rem;
+  color: var(--lime);
+}
+.service-record summary .icon:last-child {
+  margin-left: auto;
+}
+.service-record[open] summary .icon:last-child {
+  transform: rotate(45deg);
+}
+.record-no {
+  color: var(--muted);
+}
+.record-content {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: clamp(1.3rem, 4vw, 6rem);
+  padding-bottom: 2rem;
+  align-items: center;
+}
+.record-content h3 {
+  margin: 1.05rem 0 0.3rem;
+  font: 650 0.747rem/1.5 var(--body);
+  color: var(--lime);
+  letter-spacing: 0.03em;
+}
+.record-content p {
+  color: #c8cabe;
+}
+.record-content p:first-child {
+  color: var(--white);
+  font-size: 0.945rem;
+}
+.record-content .small-link {
+  margin-top: 0.8rem;
+}
+.record-art {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.6;
+  background: #0a0b09;
+}
+.service-effect {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.art-vision .service-effect,
+.art-language .service-effect {
+  background: linear-gradient(
+    0deg,
+    transparent 46%,
+    #c5ff3822 50%,
+    transparent 51%
+  );
+  animation: scan 5s linear infinite;
+}
+.art-integration .service-effect,
+.art-automation .service-effect {
+  background: repeating-linear-gradient(
+    115deg,
+    transparent 0 24%,
+    #c5ff3822 24.2%,
+    transparent 24.4% 46%
+  );
+  background-size: 200% 100%;
+  animation: stream 8s linear infinite;
+}
+.art-generative img,
+.art-learning img {
+  animation: breathe 7s ease-in-out infinite alternate;
+}
+.art-agents img,
+.art-governance img {
+  animation: pivot 9s ease-in-out infinite alternate;
+}
+.art-custom img,
+.art-ai img {
+  animation: assemble 7s ease-in-out infinite alternate;
+}
+.art-predictive img,
+.art-consulting img {
+  animation: survey 8s ease-in-out infinite alternate;
+}
+.benefit-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.4rem;
+}
+.benefit-list > div {
+  border-top: 1px solid var(--line);
+  padding-top: 1.2rem;
+}
+.benefit-list p {
+  color: var(--muted);
+  margin-top: 0.65rem;
+}
+
+.module-sculpture img {
+  mask-image: linear-gradient(90deg, transparent, #000 14% 93%, transparent);
+}
+.art-language .service-effect {
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 1.5rem,
+    #d4af3722 1.55rem 1.6rem
+  );
+  animation: semantic 6s ease-in-out infinite alternate;
+}
+.art-learning .service-effect {
+  background: radial-gradient(ellipse at 70% 42%, #ffad471f, transparent 45%);
+  animation: signal 3s infinite alternate;
+}
+.art-governance img {
+  transform-origin: 50% 27%;
+  animation: balance 5s ease-in-out infinite alternate;
+}
+.art-predictive .service-effect {
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    #ffd0911c,
+    transparent 58%
+  );
+  animation: forecast 6s infinite;
+}
+.art-custom img {
+  animation: assemble 6s ease-in-out infinite alternate;
+}
+.art-ai img {
+  animation: breathe 11s ease-in-out infinite alternate;
+}
+.art-integration .service-effect {
+  background: linear-gradient(
+    45deg,
+    transparent 46%,
+    #f7dec527 50%,
+    transparent 53%
+  );
+  background-size: 220%;
+  animation: stream 8s linear infinite;
+}
+@keyframes signal {
+  to {
+    opacity: 0.2;
+  }
+}
+@keyframes forecast {
+  from {
+    transform: translateX(-60%);
+  }
+  to {
+    transform: translateX(70%);
+  }
+}
+@keyframes balance {
+  from {
+    transform: scale(1.025) rotate(-1.4deg);
+  }
+  to {
+    transform: scale(1.025) rotate(1.4deg);
+  }
+}
+@keyframes semantic {
+  to {
+    transform: translateX(1.55rem);
+  }
+}
+
+/* Service explorer */
+.catalogue {
+  background: radial-gradient(ellipse at 85% 4%, #29331c 0, transparent 37%), #10120e;
+}
+.catalogue .section-heading {
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.catalogue .section-heading p {
+  margin-top: 1rem;
+  color: #b8bfad;
+}
+.jump-label {
+  flex: 0 0 min(18rem, 100%);
+  color: #cbd3c0;
+  letter-spacing: .04em;
+}
+.jump-label select {
+  width: 100%;
+  min-height: 3.2rem;
+  border-color: #515e46;
+  border-radius: .5rem;
+  background-color: #1a2016;
+  transition: border-color .2s, background-color .2s;
+}
+.jump-label select:hover,
+.jump-label select:focus-visible {
+  border-color: var(--lime);
+  background-color: #232d1d;
+}
+.service-records {
+  display: grid;
+  gap: .65rem;
+  border: 0;
+}
+.service-record {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #364130;
+  border-radius: .8rem;
+  background: #171c15;
+  scroll-margin-top: calc(var(--header) + 1rem);
+  transition: background-color .25s, border-color .25s, box-shadow .25s;
+}
+.service-record:hover,
+.service-record:focus-within {
+  border-color: #7e9c53;
+  background: #1d261b;
+}
+.service-record[open] {
+  border-color: #829f56;
+  background: linear-gradient(125deg, #202b1b, #151b13 70%);
+  box-shadow: 0 14px 40px #0003;
+}
+.service-record summary {
+  display: grid;
+  grid-template-columns: 2.7rem 3rem minmax(0, 1fr) 2.6rem;
+  gap: 1rem;
+  padding: 1.2rem 1.5rem;
+  min-height: 5.8rem;
+  align-items: center;
+  list-style: none;
+}
+.service-record summary::-webkit-details-marker { display: none; }
+.service-record summary > .icon:first-of-type {
+  box-sizing: content-box;
+  width: 1.4rem;
+  height: 1.4rem;
+  padding: .65rem;
+  border: 1px solid #48593c;
+  border-radius: .65rem;
+  background: #26331e;
+  transition: background-color .25s, transform .25s;
+}
+.service-record summary > .icon:last-child {
+  box-sizing: content-box;
+  width: 1rem;
+  height: 1rem;
+  padding: .65rem;
+  margin: 0;
+  border: 1px solid #617353;
+  border-radius: 50%;
+  transition: transform .3s, color .25s, background-color .25s;
+}
+.service-record:hover summary > .icon:first-of-type,
+.service-record:focus-within summary > .icon:first-of-type {
+  background: #354b27;
+  transform: translateY(-2px);
+}
+.service-record[open] summary > .icon:last-child {
+  color: #182110;
+  background: var(--lime);
+  border-color: var(--lime);
+  transform: rotate(45deg);
+}
+.record-content {
+  padding: .25rem 1.5rem 1.5rem;
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+html.motion-enabled .service-record[open] .record-content {
+  animation: service-enter .5s cubic-bezier(.2,.7,.2,1) both;
+}
+@keyframes service-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.record-art {
+  border: 1px solid #46513b;
+  border-radius: .55rem;
+}
+.record-content h3 {
+  color: #c5ff38;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.record-content .small-link {
+  margin-top: 1.35rem;
+}

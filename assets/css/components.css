@@ -1,0 +1,181 @@
+.header {
+  position: sticky;
+  z-index: 25;
+  top: 0;
+  background: #080908;
+  border-bottom: 1px solid #292b25;
+}
+.nav-row {
+  height: var(--header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  transition: height 0.3s;
+}
+.header.compact .nav-row {
+  height: 4.45rem;
+}
+.brand,
+.footer-logo {
+  display: block;
+}
+.brand img,
+.footer-logo {
+  width: clamp(143px, 12.6vw, 205px);
+  height: auto;
+}
+.nav-row nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.4rem, 2.6vw, 3.3rem);
+}
+.nav-row nav a {
+  position: relative;
+  padding: 0.8rem 0.05rem;
+  color: #cacbc6;
+  font-size: 0.81rem;
+  font-weight: 570;
+}
+.nav-row nav a:hover,
+.nav-row nav a[aria-current] {
+  color: var(--white);
+}
+.nav-row nav a::after {
+  position: absolute;
+  content: "";
+  height: 2px;
+  background: var(--lime);
+  bottom: 0.32rem;
+  left: 0;
+  right: 0;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s;
+}
+.nav-row nav a[aria-current]::after,
+.nav-row nav a:hover::after {
+  transform: scaleX(1);
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.btn.nav-cta {
+  min-height: 2.65rem;
+  border-color: #83964d;
+  color: var(--lime);
+  padding: 0.65rem 1.12rem;
+}
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  color: var(--white);
+  place-items: center;
+}
+.menu-toggle .icon {
+  width: 24px;
+  height: 24px;
+}
+.closing {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(5rem, 9vw, 10rem);
+  background: #10130c;
+  overflow: hidden;
+}
+.closing-art {
+  position: absolute;
+  inset: 0 0 0 38%;
+  z-index: -1;
+}
+.closing-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #10130c, transparent 60%);
+}
+.closing-art img {
+  object-position: 50% 48%;
+  opacity: 0.85;
+}
+.closing .shell > div {
+  max-width: 58%;
+}
+.closing p:not(.eyebrow) {
+  margin: 1.4rem 0 1.8rem;
+  color: #cdcec5;
+}
+.closing h2 {
+  font-size: clamp(2.61rem, 4.68vw, 6.3rem);
+}
+footer {
+  padding-top: clamp(3.5rem, 6vw, 7rem);
+  background: #0a0b09;
+  border-top: 1px solid #434b31;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 0.72fr 1fr 1fr;
+  gap: 2rem;
+}
+.footer-statement {
+  margin-top: 1.5rem;
+  font: 450 clamp(1.26rem, 2.07vw, 2.25rem) / 1.1 var(--display);
+  letter-spacing: -0.06em;
+}
+.footer-grid h2 {
+  font: 500 0.72rem/1.5 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--lime);
+  margin-bottom: 1rem;
+}
+.footer-grid > div > a:not(:first-child),
+.footer-grid address {
+  display: block;
+  font-size: 0.828rem;
+  color: #c3c5bc;
+  line-height: 1.9;
+}
+.footer-grid a:hover,
+.footer-base a:hover {
+  color: var(--lime);
+}
+footer .icon {
+  display: inline-block;
+  vertical-align: middle;
+  width: 1rem;
+  height: 1rem;
+}
+.footer-base {
+  margin-top: 3.2rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  color: #b8bcb0;
+  font-size: 0.738rem;
+}
+.footer-base > div,
+.motion-toggle {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+}
+.motion-toggle {
+  gap: 0.55rem;
+  min-height: 44px;
+  font-size: inherit;
+  padding: 0;
+}
+.footer-base a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 0.55rem;
+}
